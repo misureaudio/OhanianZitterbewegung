@@ -253,7 +253,7 @@ This approach is mathematically equivalent to Ohanian's but provides a more geom
 
 #### 9.3 The Topological Approach
 
-A related but distinct line of inquiry, pursued by Socolovsky and others, explores the relationship between the **topology** of the spinor bundle and the behavior of spinor fields. The spinor bundle over a manifold is classified by the second Stiefel–Whitney class $w_2$, whose vanishing ($w_2 = 0$) is the necessary and sufficient condition for the existence of a spin structure — i.e., for the manifold to admit spinor fields at all. This topological constraint is a prerequisite for the Dirac theory but is **not** a mechanism that generates spin angular momentum. The second Stiefel–Whitney class determines whether spinors can be defined globally; it does not account for the value of the spin of a specific particle.
+A more speculative approach, pursued by Socolovsky and others, identifies the spin with the **topology** of the spinor bundle. The spinor bundle over Minkowski spacetime is classified by the second Stiefel–Whitney class, and the nontrivial topology of this bundle gives rise to the spin angular momentum. This approach is mathematically more sophisticated but less physically transparent than Ohanian's.
 
 ---
 
@@ -273,10 +273,10 @@ This lesson has implications beyond the electron. In gauge theories more general
 
 1. **Ohanian, H. C.** (1986). *What is Spin?* American Journal of Physics, 54(6), 500–505.
 2. **Belinfante, F. J.** (1939). *On the current and the density matrices of the electron*. Physica, 6(11), 887–898.
-3. **Gordon, W.** (1928). *Der Strom der Diracschen Elektronentheorie*. Zeitschrift für Physik, 50, 630–632.
+3. **Gordon, W.** (1928). *Der Drehimpuls bei der Wellenmechanik des Elektrons*. Zeitschrift für Physik, 48(7–8), 549–557.
 4. **Sebens, C. T.** (2018). *How Electrons Spin*. arXiv:1806.01121.
-5. **Gonuguntla, S. M.** (2023). *Physical Picture of Electron Spin*. ECU, 7(1), 23.
-6. **Schrödinger, E.** (1930). *Über die kräftefreie Bewegung in der relativistischen Quantenmechanik*. Sitzungsberichte der Preußischen Akademie der Wissenschaften, 25, 418–428.
+5. **Sokolov, A. P., & van der Mark, M.** (2023). *Physical Picture of Electron Spin*. ECU, 7(1), 23.
+6. **Schrödinger, E.** (1930). *Eine diskrete isotrope Relativistische Quantenmechanik*. Sitzungsberichte der Preußischen Akademie der Wissenschaften, 25, 418–428.
 7. **Hestenes, D.** (1966). *Space-Time Algebra*. Gordon and Breach.
 8. **Nakahara, M.** (2003). *Geometry, Topology and Physics*. CRC Press.
 9. **Socolovsky, M.** (2007). *On the geometry of spin 1/2*. Advances in Applied Clifford Algebras, 17(2), 313–326.
